@@ -6,6 +6,8 @@ An automated Python pipeline to digitize public-domain historical Turkish books 
 
 | Title | Author | Year | Pages | Entries | Dataset | Archive / Binary | Notes |
 |---|---|---:|---:|---:|---|---|---|
+| *İmlâ Lûgati* | Dil Encümeni | 1928 | 396 | 23,038 | [JSON](data/imla_lugati_dil_encumeni_1928.json) / [CSV](data/imla_lugati_dil_encumeni_1928.csv) | [archive.org](https://archive.org/details/imla-lugati-1928_202611) | Unproofread RTL 2-column Cloud Vision OCR (Ottoman Arabic + 1928 Latin Turkish) |
+| *Felsefe ve Gramer Terimleri* | Türk Dil Kurumu (T.D.K.) | 1942 | 312 | 4,916 | [JSON](data/felsefe_ve_gramer_terimleri_1942.json) / [CSV](data/felsefe_ve_gramer_terimleri_1942.csv) | [archive.org](https://archive.org/details/felsefe-ve-gramer-terimleri) | Unproofread Cloud Vision OCR; 6 trilingual Philosophy & Grammar sections (`tr`/`osm`/`fr`) |
 | *Osmanlıcadan Türkçeye Söz Karşılıkları: Tarama Dergisi (Cilt 2)* | Türk Dili Tetkik Cemiyeti (T.D.T.C.) | 1934 | 459 | 29,615 | [JSON](data/tarama_dergisi_cilt2_1934.json) / [CSV](data/tarama_dergisi_cilt2_1934.csv) | [archive.org](https://archive.org/details/osmanlicadan-turkceye-soz-karsiliklari-tarama-dergisi-cilt-2_202611) | Unproofread 2-column Cloud Vision OCR (*Türkçeden Osmanlıcaya İndeks*) |
 | *Türkçeden Osmanlıcaya Cep Kılavuzu* | Türk Dil Kurumu (T.D.K.) | 1935 | 353 | 7,611 | [JSON](data/turkceden_osmanlicaya_cep_kilavuzu_1935.json) / [CSV](data/turkceden_osmanlicaya_cep_kilavuzu_1935.csv) | [archive.org](https://archive.org/details/turkceden-osmanlicaya-cep-kilavuzu_202611) | Unproofread Cloud Vision OCR; mixed Turkish, Ottoman Turkish, and French equivalents |
 
